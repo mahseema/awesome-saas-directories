@@ -39,6 +39,7 @@ A curated list of top best directories and platforms to launch and promote your 
 
 A More Complete List of AI Directories are available on **[best-of-ai/ai-directories](https://github.com/best-of-ai/ai-directories)**
 
+- [AIWebsiteDirectory](https://aiwebsitedirectory.com) - Curated AI tools directory with a 6-factor originality rubric, MCP server, and free badge-verified dofollow listings.
 - [Altern](https://altern.ai) - Find almost anything related to AI
 - [AI For Developers](https://aifordevelopers.org) - Access curated AI SDKs, copilots, and APIs to supercharge your development workflow.
 - [There's an AI](https://theresanai.com) - The best AI Tools Directory
