@@ -39,6 +39,7 @@ A curated list of top best directories and platforms to launch and promote your 
 
 A More Complete List of AI Directories are available on **[best-of-ai/ai-directories](https://github.com/best-of-ai/ai-directories)**
 
+- [Taskade Genesis](https://www.taskade.com/apps) - Public showcase where makers publish Taskade Genesis apps for discovery, live previews, and App Kit clones. New subscribers only: code CYBER is 30% off the first year of a yearly plan at https://www.taskade.com/pricing through December 31, 2026, 11:59 PM Pacific.
 - [Altern](https://altern.ai) - Find almost anything related to AI
 - [AI For Developers](https://aifordevelopers.org) - Access curated AI SDKs, copilots, and APIs to supercharge your development workflow.
 - [There's an AI](https://theresanai.com) - The best AI Tools Directory
