@@ -44,6 +44,8 @@ A More Complete List of AI Directories are available on **[best-of-ai/ai-directo
 - [There's an AI](https://theresanai.com) - The best AI Tools Directory
 - [Future Tools](https://futuretools.io) - Stay up-to-date on AI Tools
 - [Toolkitly](https://www.toolkitly.com) – Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
+-  [AITrustList](https://aitrustlist.com) - AI software directory ranked by estimated monthly visits and traffic growth, not paid placement — every entry carries named-editor pros and cons plus a last-verified date.
+-  [AIHuntList](https://aihuntlist.com) - AI product discovery platform: browse AI apps by category, tag and use case, with editor-reviewed listings.
 
 
 ---
