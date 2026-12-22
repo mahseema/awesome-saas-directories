@@ -44,6 +44,7 @@ A More Complete List of AI Directories are available on **[best-of-ai/ai-directo
 - [There's an AI](https://theresanai.com) - The best AI Tools Directory
 - [Future Tools](https://futuretools.io) - Stay up-to-date on AI Tools
 - [Toolkitly](https://www.toolkitly.com) – Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates!
+- [Stepthrough](https://learn.ynteractive.com/content/ai-tools) - Free AI tools directory with hands-on lessons. Free listings through a [1-minute submit form](https://ynteractive.com/content/ai-tools/submit).
 
 
 ---
