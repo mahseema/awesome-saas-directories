@@ -20,6 +20,10 @@ A curated list of top best directories and platforms to launch and promote your 
 - [Zapier Directory](https://zapier.com/apps) - Tools integrated with Zapier.
 - [B2B Stack](https://www.b2bstack.com.br) - SaaS tools for B2B use.
 - [TapRefer](https://www.taprefer.com) - Biggest directory of affiliate programs.
+- [Boilerplates Directory](https://boilerplates.directory) - Curated directory comparing SaaS boilerplates and starter kits by stack and pricing.
+- [MCPizy](https://mcpizy.com) - Directory of 900+ Model Context Protocol (MCP) servers with install guides and security audit scores.
+- [PWA Directory](https://pwa.directory) - Curated directory of Progressive Web Apps with install guides and free maker submissions.
+- [Web Apps Directory](https://webapps.directory) - Curated directory of browser-based web apps and AI tools with free submissions.
 
 ---
 
