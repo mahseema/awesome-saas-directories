@@ -54,6 +54,7 @@ A More Complete List of AI Directories are available on **[best-of-ai/ai-directo
 - [Dealify](https://dealify.com/) - SaaS deals for early adopters.
 - [StackSocial](https://stacksocial.com/) - Software deals and bundles.
 - [SaaSPromo](https://saaspromo.com/) - Promote your SaaS with targeted campaigns.
+- [IndieMarkdowns](https://indiemarkdowns.com/) - Free directory of deals on independent Mac apps, iOS apps and developer tools; free for makers to list a deal.
 
 ---
 
