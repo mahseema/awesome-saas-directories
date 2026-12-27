@@ -12,6 +12,7 @@ A curated list of top best directories and platforms to launch and promote your 
 - [Capterra](https://www.capterra.com/) - Comprehensive software listing and reviews.
 - [GetApp](https://www.getapp.com/) - Discover and compare software tools.
 - [Trustpilot](https://www.trustpilot.com/) - Collect customer reviews to establish trust.
+- [RankInPublic](https://rankinpublic.xyz/agents) - Curated SaaS directory & weekly tournament launchpad (DR 55) with a keyless Agent API (`/api/agent/submit`, `/llms.txt`) and free dofollow via badge or social mention.
 
 ---
 
