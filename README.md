@@ -83,6 +83,7 @@ A More Complete List of AI Directories are available on **[best-of-ai/ai-directo
 - [Techjury](https://techjury.net/) - SaaS reviews and insights.
 
 ---
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync (free tier available).
 
 ## 🌐 Global SaaS Directories
 - [Clutch.co](https://clutch.co/) - B2B reviews and comparisons.
